@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Meher Fragrances | Premium Perfumes & Attars in Hyderabad</title>
+    <meta name="description" content="Discover premium, long-lasting fragrances, attars, and signature perfumes at Meher Fragrances in Hyderabad. Spritz Happiness Spread Joy.">
+    <meta name="keywords" content="Perfumes in Hyderabad, Attar, Meher Fragrances, Buy Perfume Online, Signature Scents, Oud, Long Lasting Perfumes India">
+    <meta name="author" content="Henry Paul">
+    <meta name="geo.region" content="IN-TG">
+    <meta name="geo.placename" content="Hyderabad">
+    <meta name="geo.position" content="17.3850;78.4867">
+    <meta name="ICBM" content="17.3850, 78.4867">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                    colors: { gold: { 400: '#FBBF24', 500: '#F59E0B', 600: '#D97706' }, dark: '#0f172a' },
+                    animation: { 'blob': 'blob 7s infinite', 'fade-in-up': 'fadeInUp 0.8s ease-out forwards' },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #020617; color: #f8fafc; overflow-x: hidden; }
+        .glass { background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .glass-card { background: rgba(30, 41, 59, 0.4); backdrop-filter: blur(10px); border: 1px solid rgba(245, 158, 11, 0.1); transition: all 0.3s ease; }
+        .glass-card:hover { transform: translateY(-5px); border-color: rgba(245, 158, 11, 0.5); box-shadow: 0 10px 30px -10px rgba(245, 158, 11, 0.3); }
+        .glass-modal { background: rgba(15, 23, 42, 0.92); backdrop-filter: blur(20px); border: 1px solid rgba(245, 158, 11, 0.25); box-shadow: 0 25px 45px -12px rgba(0,0,0,0.5); }
+        
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #0f172a; border-radius: 8px; }
+        ::-webkit-scrollbar-thumb { background: #F59E0B; border-radius: 8px; }
+        ::-webkit-scrollbar-thumb:hover { background: #fbbf24; }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+        input[type="number"]::-webkit-inner-spin-button, 
+        input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+        
+        /* fixed size radio styling */
+        .size-radio:checked + label {
+            background-color: #F59E0B !important;
+            color: #000000 !important;
+            font-weight: 600;
+            border-color: #F59E0B !important;
+            box-shadow: 0 0 8px rgba(245,158,11,0.5);
+        }
+        
+        .opacity-0-js { opacity: 0; transform: translateY(20px); } 
+        
+        /* modal safe & scroll improvements */
+        .modal-scroll-lock { overflow: hidden !important; }
+        .modal-content-scroll {
+            scrollbar-width: thin;
+            overscroll-behavior: contain;
+        }
+        
+        /* ensure toast is interactive */
+        #toast {
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="antialiased relative selection:bg-gold-500 selection:text-black">
+
+    <div class="fixed inset-0 z-[-1] overflow-hidden pointer-events-none">
+        <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-gold-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob"></div>
+        <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-blue-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob" style="animation-delay: 2s"></div>
+        <div class="absolute bottom-[-20%] left-[20%] w-96 h-96 bg-purple-600 rounded-full mix-blend-multiply filter blur-[128px] opacity-20 animate-blob" style="animation-delay: 4s"></div>
+    </div>
+
+    <nav class="fixed w-full z-50 top-0 transition-all duration-300 glass" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+                    <div class="w-12 h-12 rounded-full border-2 border-gold-500 flex items-center justify-center bg-black/50 shadow-[0_0_15px_rgba(245,158,11,0.5)]">
+                        <span class="text-gold-500 font-serif font-bold text-xl tracking-wider">MF</span>
+                    </div>
+                    <div>
+                        <h1 class="font-serif text-xl font-bold text-white tracking-wider">MEHER <span class="text-gold-500">FRAGRANCES</span></h1>
+                        <p class="text-xs text-slate-400 tracking-widest hidden sm:block">Spritz Happiness Spread Joy</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-sm text-slate-300 hover:text-gold-500 transition-colors">Home</a>
+                    <a href="#collection" class="text-sm text-slate-300 hover:text-gold-500 transition-colors">Collection</a>
+                </div>
+                <button onclick="toggleCart()" class="relative p-2 text-slate-300 hover:text-gold-500 transition-colors group">
+                    <i class="fa-solid fa-shopping-bag text-2xl group-hover:scale-110 transition-transform"></i>
+                    <span id="cart-count" class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-black transform translate-x-1/4 -translate-y-1/4 bg-gold-500 rounded-full shadow-[0_0_10px_rgba(245,158,11,0.8)]">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative pt-32 pb-10 lg:pt-48 lg:pb-20 overflow-hidden flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-center">
+            <h2 class="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight animate-fade-in-up">
+                Discover Your <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-yellow-200 filter drop-shadow-[0_0_10px_rgba(245,158,11,0.5)]">Signature Scent</span>
+            </h2>
+        </div>
+    </section>
+
+    <section id="collection" class="py-10 relative z-10 min-h-screen">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="sticky top-20 z-40 bg-[#020617]/95 backdrop-blur-xl py-4 -mx-4 px-4 sm:mx-0 sm:px-0 mb-8 border-b border-slate-800/50 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.8)]">
+                <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
+                    <div class="w-full lg:w-auto overflow-x-auto scrollbar-hide snap-x">
+                        <div class="flex gap-3 pb-2" id="category-tabs">
+                            <button onclick="setCategory('All')" class="category-btn active whitespace-nowrap px-5 py-2 rounded-full text-sm font-medium border border-gold-500 bg-gold-500 text-black transition-all snap-start shadow-[0_0_10px_rgba(245,158,11,0.5)]">All Fragrances</button>
+                            <button onclick="setCategory('Fresh & Aqua')" class="category-btn whitespace-nowrap px-5 py-2 rounded-full text-sm font-medium border border-slate-600 text-slate-300 hover:border-gold-400 hover:text-white transition-all snap-start">Fresh & Aqua</button>
+                            <button onclick="setCategory('Oud & Woody')" class="category-btn whitespace-nowrap px-5 py-2 rounded-full text-sm font-medium border border-slate-600 text-slate-300 hover:border-gold-400 hover:text-white transition-all snap-start">Oud & Woody</button>
+                            <button onclick="setCategory('Floral & Sweet')" class="category-btn whitespace-nowrap px-5 py-2 rounded-full text-sm font-medium border border-slate-600 text-slate-300 hover:border-gold-400 hover:text-white transition-all snap-start">Floral & Sweet</button>
+                            <button onclick="setCategory('Designer & Signature')" class="category-btn whitespace-nowrap px-5 py-2 rounded-full text-sm font-medium border border-slate-600 text-slate-300 hover:border-gold-400 hover:text-white transition-all snap-start">Designer & Signature</button>
+                        </div>
+                    </div>
+                    <div class="relative w-full lg:w-80 flex-shrink-0">
+                        <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none"><i class="fa-solid fa-search text-slate-400"></i></div>
+                        <input type="text" id="searchInput" onkeyup="filterProducts()" placeholder="Search Fragrances..." class="block w-full pl-10 pr-3 py-3 border border-slate-700 rounded-xl bg-slate-800/50 text-slate-300 focus:outline-none focus:border-gold-500 backdrop-blur-sm transition-all">
+                    </div>
+                </div>
+            </div>
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+            <div id="no-results" class="hidden text-center py-12 text-slate-400"><p>No fragrances found.</p></div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-8 border-t border-slate-800 text-center relative z-10">
+        <p class="text-slate-500 text-sm">&copy; <script>document.write(new Date().getFullYear())</script> Meher Fragrances. All rights reserved.<br><span class="text-xs text-gold-500/50 mt-2 block tracking-widest">DESIGNED BY HENRY PAUL</span></p>
+    </footer>
+
+    <!-- IMPROVED MODAL - NO OVERFLOW, PROPER SCROLL & CLOSE BUTTON ALWAYS VISIBLE -->
+    <div id="product-modal-overlay" class="fixed inset-0 bg-black/85 backdrop-blur-md z-[90] hidden transition-all duration-300 opacity-0 flex items-center justify-center p-3 md:p-6" onclick="closeProductModal(event)">
+        <div id="product-modal-content" class="glass-modal w-full max-w-5xl rounded-2xl overflow-hidden shadow-2xl relative flex flex-col md:flex-row max-h-[90vh] md:max-h-[90vh] transform scale-95 transition-all duration-300" onclick="event.stopPropagation()">
+            <!-- close button - always accessible -->
+            <button onclick="closeProductModal()" class="absolute top-3 right-3 z-20 w-10 h-10 bg-black/70 hover:bg-gold-500 rounded-full flex items-center justify-center text-white hover:text-black transition-all backdrop-blur-sm border border-white/20 shadow-lg">
+                <i class="fa-solid fa-times text-lg"></i>
+            </button>
+            <!-- left image section with fixed height on mobile, flex on desktop -->
+            <div class="w-full md:w-2/5 h-64 md:h-auto relative overflow-hidden shrink-0 bg-slate-800">
+                <img id="modal-img" src="" alt="Product" class="w-full h-full object-cover transition-transform duration-700">
+                <div class="absolute bottom-4 left-4 z-10 bg-black/60 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/10 flex items-center gap-2">
+                    <span id="modal-rating-stars" class="text-gold-400 text-xs"></span>
+                    <span id="modal-rating-text" class="text-white text-xs font-medium"></span>
+                </div>
+            </div>
+            <!-- right content - scrollable, never overflowing outside modal -->
+            <div class="w-full md:w-3/5 p-5 md:p-7 flex flex-col overflow-y-auto modal-content-scroll">
+                <div class="mb-2"><span id="modal-category" class="text-gold-500 text-xs font-bold tracking-widest uppercase bg-gold-500/10 px-2 py-0.5 rounded-full"></span></div>
+                <h2 id="modal-title" class="text-2xl md:text-3xl font-serif font-bold text-white mb-3 leading-tight"></h2>
+                <p id="modal-desc" class="text-slate-300 text-sm md:text-base leading-relaxed mb-5"></p>
+                <div class="grid grid-cols-2 gap-3 mb-5">
+                    <div class="bg-slate-800/60 p-3 rounded-xl border border-slate-700/50"><p class="text-xs text-slate-400 mb-1"><i class="fa-solid fa-leaf text-gold-500 mr-1"></i> Key Notes</p><p id="modal-ingredients" class="text-sm text-white font-medium"></p></div>
+                    <div class="bg-slate-800/60 p-3 rounded-xl border border-slate-700/50"><p class="text-xs text-slate-400 mb-1"><i class="fa-solid fa-user text-gold-500 mr-1"></i> Best For</p><p id="modal-target" class="text-sm text-white font-medium"></p></div>
+                </div>
+                <div class="mt-auto">
+                    <p class="text-sm text-slate-400 mb-3">Select Volume (ml)</p>
+                    <div id="modal-sizes" class="flex gap-3 flex-wrap mb-6"></div>
+                    <div class="flex flex-col sm:flex-row items-center justify-between pt-5 border-t border-slate-700/50 gap-4">
+                        <div><p class="text-xs text-slate-400 mb-1">Total Price</p><p id="modal-price" class="text-3xl md:text-4xl font-bold text-gold-400">₹0</p></div>
+                        <button id="modal-add-btn" class="w-full sm:w-auto bg-gold-500 hover:bg-gold-400 text-black font-bold py-3 px-8 rounded-full shadow-[0_0_15px_rgba(245,158,11,0.4)] transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2 text-base">
+                            <i class="fa-solid fa-bag-shopping"></i> Add to Bag
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CART SIDEBAR -->
+    <div id="cart-overlay" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-[70] hidden transition-opacity opacity-0" onclick="toggleCart()"></div>
+    <div id="cart-modal" class="fixed top-0 right-0 h-full w-full sm:w-[400px] bg-slate-900 border-l border-slate-800 z-[80] transform translate-x-full transition-transform duration-300 flex flex-col shadow-2xl">
+        <div class="p-5 border-b border-slate-800 flex justify-between items-center bg-slate-900/90 backdrop-blur-md">
+            <h2 class="text-xl font-serif font-bold text-white"><i class="fa-solid fa-bag-shopping text-gold-500 mr-2"></i> Your Bag</h2>
+            <button onclick="toggleCart()" class="text-slate-400 hover:text-white w-8 h-8 rounded-full hover:bg-slate-800 flex items-center justify-center"><i class="fa-solid fa-times"></i></button>
+        </div>
+        <div id="cart-items" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+        <div class="p-5 border-t border-slate-800 bg-slate-900">
+            <div class="flex justify-between items-center mb-4"><span class="text-slate-400">Total</span><span id="cart-total" class="text-2xl font-bold text-white">₹0</span></div>
+            <button onclick="checkout()" class="w-full py-4 bg-green-500 hover:bg-green-400 text-black font-bold rounded-xl flex items-center justify-center gap-2 transition-all shadow-[0_0_15px_rgba(34,197,94,0.3)]"><i class="fa-brands fa-whatsapp text-xl"></i> Order via WhatsApp</button>
+        </div>
+    </div>
+
+    <div id="toast" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 bg-slate-800 border border-gold-500/50 text-white px-6 py-3 rounded-full shadow-[0_0_20px_rgba(0,0,0,0.5)] z-[100] translate-y-20 opacity-0 transition-all duration-300 flex items-center gap-3"><i class="fa-solid fa-check-circle text-gold-500"></i><span id="toast-msg">Item added to cart</span></div>
+
+    <script>
+        // ---------- RAW PRODUCT DATA ----------
+        const rawProducts = [
+            { id: 1, name: "Aqua Kiss", category: "Fresh & Aqua", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 2, name: "Amir Al Oud", category: "Oud & Woody", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 3, name: "Adeeb", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 4, name: "Al Zubra", category: "Designer & Signature", prices: { 20: 350, 30: 450, 50: 700, 100: 1350 } },
+            { id: 5, name: "Bad Boy", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 6, name: "Bushra", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 7, name: "Bombshell", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 8, name: "BR540", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 9, name: "Burberry My", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 10, name: "Blu AJ", category: "Fresh & Aqua", prices: { 20: 350, 30: 450, 50: 700, 100: 1350 } },
+            { id: 11, name: "Black Opium (YSL Type)", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 12, name: "Black Oud", category: "Oud & Woody", prices: { 20: 400, 30: 500, 50: 750, 100: 1400 } },
+            { id: 13, name: "Bade Al Oud", category: "Oud & Woody", prices: { 20: 400, 30: 500, 50: 750, 100: 1400 } }, { id: 14, name: "Blue De Chanel", category: "Fresh & Aqua", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 15, name: "CK One", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 16, name: "Cool Water", category: "Fresh & Aqua", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 17, name: "Cool Water Intense", category: "Fresh & Aqua", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 18, name: "CR7", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 19, name: "Creed Aventus", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 20, name: "Choco Musk", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 21, name: "Deeds", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 22, name: "Dior Sauvage", category: "Designer & Signature", prices: { 20: 450, 30: 550, 50: 850, 100: 1450 } },
+            { id: 23, name: "Eshasal Arabian", category: "Designer & Signature", prices: { 20: 350, 30: 450, 50: 700, 100: 1350 } }, { id: 24, name: "Gucci Flora", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 25, name: "Good Girl (CH)", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 26, name: "Hawas Ice", category: "Fresh & Aqua", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 27, name: "Hawas Fire", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 28, name: "Imperial Valley", category: "Oud & Woody", prices: { 20: 400, 30: 500, 50: 750, 100: 1400 } },
+            { id: 29, name: "Kesar Chandan", category: "Oud & Woody", prices: { 20: 350, 30: 450, 50: 700, 100: 1350 } }, { id: 30, name: "MBA Signature", category: "Designer & Signature", prices: { 20: 350, 30: 400, 50: 700, 100: 1250 } },
+            { id: 31, name: "Madina", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 32, name: "Madhavi", category: "Designer & Signature", prices: { 20: 350, 30: 450, 50: 700, 100: 1200 } },
+            { id: 33, name: "Musk Rajali", category: "Oud & Woody", prices: { 20: 400, 30: 500, 50: 750, 100: 1400 } }, { id: 34, name: "Mysore Sandal", category: "Oud & Woody", prices: { 20: 350, 30: 450, 50: 700, 100: 1100 } },
+            { id: 35, name: "One Million", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 36, name: "Oud Manal", category: "Oud & Woody", prices: { 20: 350, 30: 450, 50: 700, 100: 1200 } },
+            { id: 37, name: "Pink Chiffon", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 38, name: "Pink Gucci", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 39, name: "Pink Lady", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 40, name: "Pure Sandal", category: "Oud & Woody", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 41, name: "Purple Oud", category: "Oud & Woody", prices: { 20: 400, 30: 500, 50: 750, 100: 1400 } }, { id: 42, name: "SweetHeart", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 43, name: "Sabaya", category: "Floral & Sweet", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 44, name: "Sandal Kerala", category: "Oud & Woody", prices: { 20: 400, 30: 500, 50: 750, 100: 1400 } },
+            { id: 45, name: "Saudi Sheikh Al Oud", category: "Oud & Woody", prices: { 20: 350, 30: 450, 50: 700, 100: 1350 } }, { id: 46, name: "Turkish Oud", category: "Oud & Woody", prices: { 20: 350, 30: 450, 50: 700, 100: 1350 } },
+            { id: 47, name: "Versace Oud Noir", category: "Oud & Woody", prices: { 20: 300, 30: 400, 50: 650, 100: 1050 } }, { id: 48, name: "Versace Eros", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1050 } },
+            { id: 49, name: "VPH", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1050 } }, { id: 50, name: "White Oud", category: "Oud & Woody", prices: { 20: 400, 30: 500, 50: 750, 100: 1400 } },
+            { id: 51, name: "9 PM Rebel", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } }, { id: 52, name: "Mogra", category: "Floral & Sweet", prices: { 20: 200, 30: 300, 50: 550, 100: 950 } },
+            { id: 53, name: "Fasli Gulab", category: "Floral & Sweet", prices: { 20: 200, 30: 300, 50: 550, 100: 950 } }, { id: 54, name: "Jannatul Firdaus", category: "Designer & Signature", prices: { 20: 300, 30: 400, 50: 650, 100: 1250 } },
+            { id: 55, name: "Rain Drop", category: "Fresh & Aqua", prices: { 20: 350, 30: 450, 50: 700, 100: 1350 } }, { id: 56, name: "Zeenat", category: "Floral & Sweet", prices: { 20: 200, 30: 300, 50: 550, 100: 950 } }
+        ];
+
+        const categoryData = {
+            "Fresh & Aqua": { img: "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80", desc: "A crisp, invigorating fragrance that captures the essence of ocean breezes and morning dew. Perfect for daily wear, keeping you fresh from morning till night.", ingredients: "Aqua, Bergamot, Sea Salt, Light Musk, Citrus Zest", target: "Unisex / Men" },
+            "Oud & Woody": { img: "https://images.unsplash.com/photo-1615160188136-cd2109861614?auto=format&fit=crop&w=600&q=80", desc: "A deep, luxurious blend of rare woods and spices. This majestic scent projects authority, warmth, and an unforgettable aura of royalty.", ingredients: "Agarwood (Oud), Pure Sandalwood, Amber, Patchouli, Exotic Spices", target: "Men / Unisex" },
+            "Floral & Sweet": { img: "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=600&q=80", desc: "A blooming, romantic bouquet of sweet petals and soft vanilla notes. Designed to spread joy and leave a mesmerizing, delicate trail wherever you go.", ingredients: "Rose Petals, Jasmine Extracts, Vanilla Bean, White Musk", target: "Women" },
+            "Designer & Signature": { img: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80", desc: "An exclusive, high-end signature scent crafted for the modern trendsetter. A complex, perfectly balanced formulation that screams luxury and sophistication.", ingredients: "Saffron, Cedarwood, Ambergris, French Lavender", target: "Unisex / Premium" }
+        };
+
+        const productsData = rawProducts.map(p => ({ ...p, img: categoryData[p.category].img, desc: categoryData[p.category].desc, ingredients: categoryData[p.category].ingredients, target: categoryData[p.category].target, rating: (Math.random() * (5.0 - 4.3) + 4.3).toFixed(1), reviews: Math.floor(Math.random() * 120) + 15 }));
+
+        let cart = [], currentCategoryFilter = 'All', currentModalProduct = null;
+        const grid = document.getElementById('product-grid'), searchInput = document.getElementById('searchInput');
+        let activeModal = false, activeCart = false;
+
+        function setBodyLock(lock) { document.body.style.overflow = lock ? 'hidden' : ''; }
+        function renderProducts(productsToRender) {
+            grid.innerHTML = '';
+            if(productsToRender.length === 0) { document.getElementById('no-results').classList.remove('hidden'); return; }
+            document.getElementById('no-results').classList.add('hidden');
+            productsToRender.forEach((product, idx) => {
+                let starHtml = ''; let r = parseFloat(product.rating);
+                for(let i=1;i<=5;i++) { if(i<=Math.floor(r)) starHtml+='<i class="fa-solid fa-star"></i>'; else if(i===Math.ceil(r) && !Number.isInteger(r)) starHtml+='<i class="fa-solid fa-star-half-stroke"></i>'; else starHtml+='<i class="fa-regular fa-star"></i>'; }
+                const card = document.createElement('div');
+                card.className = `glass-card rounded-3xl overflow-hidden cursor-pointer group flex flex-col justify-between opacity-0-js transition-all duration-500`;
+                card.style.transitionDelay = `${(idx % 8) * 50}ms`;
+                card.onclick = () => openProductModal(product.id);
+                card.innerHTML = `<div class="h-48 overflow-hidden relative"><img src="${product.img}" alt="${product.name}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"><div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent"></div><div class="absolute bottom-3 left-4 right-4 flex justify-between items-end"><span class="text-xs font-bold tracking-wider text-gold-500 uppercase bg-black/50 backdrop-blur-sm px-2 py-1 rounded border border-gold-500/30">${product.category}</span><div class="text-gold-400 text-xs flex items-center gap-1 bg-black/50 backdrop-blur-sm px-2 py-1 rounded">${starHtml} <span class="text-white ml-1">(${product.rating})</span></div></div></div><div class="p-5 flex-1 flex flex-col"><h4 class="text-xl font-serif font-bold text-white leading-tight mb-2">${product.name}</h4><div class="mt-auto pt-4 flex justify-between items-center"><div><span class="text-xs text-slate-400">Starts from</span><span class="text-xl font-bold text-gold-400 block">₹${product.prices[20]}</span></div><button class="bg-white/10 group-hover:bg-gold-500 text-white group-hover:text-black w-10 h-10 rounded-full flex items-center justify-center transition-all shadow-md"><i class="fa-solid fa-arrow-right"></i></button></div></div>`;
+                grid.appendChild(card);
+            });
+            setTimeout(() => { document.querySelectorAll('.opacity-0-js').forEach(el => el.classList.remove('opacity-0-js')); }, 50);
+        }
+
+        function openProductModal(productId) {
+            currentModalProduct = productsData.find(p => p.id === productId);
+            const p = currentModalProduct;
+            document.getElementById('modal-img').src = p.img;
+            document.getElementById('modal-category').innerText = p.category;
+            document.getElementById('modal-title').innerText = p.name;
+            document.getElementById('modal-desc').innerText = p.desc;
+            document.getElementById('modal-ingredients').innerText = p.ingredients;
+            document.getElementById('modal-target').innerText = p.target;
+            let starHtml = '';
+            for(let i=1;i<=5;i++) { if(i<=Math.floor(p.rating)) starHtml+='<i class="fa-solid fa-star"></i>'; else if(i===Math.ceil(p.rating)) starHtml+='<i class="fa-solid fa-star-half-stroke"></i>'; else starHtml+='<i class="fa-regular fa-star"></i>'; }
+            document.getElementById('modal-rating-stars').innerHTML = starHtml;
+            document.getElementById('modal-rating-text').innerText = `${p.rating} (${p.reviews} reviews)`;
+            const sizesContainer = document.getElementById('modal-sizes');
+            sizesContainer.innerHTML = Object.keys(p.prices).map(size => `<div class="relative"><input class="sr-only size-radio modal-size-radio" type="radio" name="modal-size" id="modal-size-${size}" value="${size}" ${size == 20 ? 'checked' : ''}><label for="modal-size-${size}" class="cursor-pointer inline-block px-5 py-2 text-sm border border-slate-600 rounded-xl text-slate-300 hover:border-gold-400 transition-colors bg-slate-800/50">${size} ML</label></div>`).join('');
+            const radios = document.querySelectorAll('input[name="modal-size"]');
+            radios.forEach(radio => radio.addEventListener('change', (e) => updateModalPrice(parseInt(e.target.value))));
+            updateModalPrice(20);
+            document.getElementById('modal-add-btn').onclick = () => { const selectedSize = parseInt(document.querySelector('input[name="modal-size"]:checked').value); addToCart(p.id, selectedSize); closeProductModal(); };
+            const overlay = document.getElementById('product-modal-overlay'), content = document.getElementById('product-modal-content');
+            overlay.classList.remove('hidden'); activeModal = true; setBodyLock(true);
+            setTimeout(() => { overlay.classList.remove('opacity-0'); content.classList.remove('scale-95'); }, 10);
+            document.addEventListener('keydown', escHandler);
+        }
+        function escHandler(e) { if(e.key === 'Escape') closeProductModal(); }
+        function updateModalPrice(size) { const priceEl = document.getElementById('modal-price'); priceEl.innerText = `₹${currentModalProduct.prices[size]}`; }
+        function closeProductModal(e) { if(e && e.target && e.target.closest && e.target.closest('#product-modal-content')) return;
+            const overlay = document.getElementById('product-modal-overlay'), content = document.getElementById('product-modal-content');
+            overlay.classList.add('opacity-0'); content.classList.add('scale-95');
+            setTimeout(() => { overlay.classList.add('hidden'); activeModal = false; if(!activeCart) setBodyLock(false); }, 250);
+            document.removeEventListener('keydown', escHandler);
+        }
+        function setCategory(cat) { currentCategoryFilter = cat;
+            document.querySelectorAll('.category-btn').forEach(btn => { if(btn.innerText === cat) btn.className = "category-btn active whitespace-nowrap px-5 py-2 rounded-full text-sm font-medium border border-gold-500 bg-gold-500 text-black transition-all shadow-[0_0_10px_rgba(245,158,11,0.5)]"; else btn.className = "category-btn whitespace-nowrap px-5 py-2 rounded-full text-sm font-medium border border-slate-600 text-slate-300 hover:border-gold-400 hover:text-white transition-all"; });
+            filterProducts();
+        }
+        function filterProducts() { const term = searchInput.value.toLowerCase(); const filtered = productsData.filter(p => p.name.toLowerCase().includes(term) && (currentCategoryFilter === 'All' || p.category === currentCategoryFilter)); renderProducts(filtered); }
+        function addToCart(pid, size) { const product = productsData.find(p=>p.id===pid); const price = product.prices[size]; const existing = cart.find(i=>i.id===pid && i.size===size); if(existing) existing.quantity+=1; else cart.push({ id:product.id, name:product.name, size, price, quantity:1, img:product.img }); updateCartUI(); showToast(`Added ${product.name} (${size}ml)`); }
+        function removeFromCart(idx) { cart.splice(idx,1); updateCartUI(); }
+        function updateQuantity(idx, delta) { if(cart[idx].quantity+delta > 0) cart[idx].quantity+=delta; else removeFromCart(idx); updateCartUI(); }
+        function updateCartUI() {
+            document.getElementById('cart-count').textContent = cart.reduce((s,i)=>s+i.quantity,0);
+            const container = document.getElementById('cart-items');
+            if(cart.length===0){ container.innerHTML=`<div class="h-full flex flex-col items-center justify-center text-slate-500 mt-20"><i class="fa-solid fa-basket-shopping text-5xl opacity-30 mb-4"></i><p>Your bag is empty.</p></div>`; document.getElementById('cart-total').textContent='₹0'; return; }
+            let total=0;
+            container.innerHTML = cart.map((item,idx)=>{ const itemTotal=item.price*item.quantity; total+=itemTotal; return `<div class="bg-slate-800/50 p-3 rounded-xl border border-slate-700 flex items-center gap-3"><img src="${item.img}" class="w-12 h-12 rounded-lg object-cover"><div class="flex-1"><h5 class="text-white font-medium text-sm">${item.name}</h5><p class="text-xs text-gold-500">${item.size}ml | ₹${item.price}</p></div><div class="flex flex-col items-end gap-2"><button onclick="removeFromCart(${idx})" class="text-slate-500 hover:text-red-400"><i class="fa-solid fa-times text-sm"></i></button><div class="flex items-center bg-slate-900 rounded-lg overflow-hidden border border-slate-700"><button onclick="updateQuantity(${idx}, -1)" class="w-6 h-6 flex items-center justify-center text-slate-400 hover:text-white">-</button><span class="w-5 text-center text-xs text-white">${item.quantity}</span><button onclick="updateQuantity(${idx}, 1)" class="w-6 h-6 flex items-center justify-center text-slate-400 hover:text-white">+</button></div></div></div>`;}).join('');
+            document.getElementById('cart-total').textContent = `₹${total}`;
+        }
+        function toggleCart() { const modal = document.getElementById('cart-modal'), overlay = document.getElementById('cart-overlay');
+            if(modal.classList.contains('translate-x-full')) { modal.classList.remove('translate-x-full'); overlay.classList.remove('hidden'); setTimeout(()=>overlay.classList.remove('opacity-0'),10); activeCart=true; setBodyLock(true); } 
+            else { modal.classList.add('translate-x-full'); overlay.classList.add('opacity-0'); setTimeout(()=>overlay.classList.add('hidden'),300); activeCart=false; if(!activeModal) setBodyLock(false); } }
+        function showToast(msg) { const toast = document.getElementById('toast'); document.getElementById('toast-msg').innerText=msg; toast.classList.remove('translate-y-20','opacity-0'); setTimeout(()=>toast.classList.add('translate-y-20','opacity-0'),2800); }
+        function checkout() { if(cart.length===0) return showToast("Your cart is empty!"); let text = "Hello Meher Fragrances! I would like to place an order:\n\n"; let total=0; cart.forEach((item,i)=>{ const it=item.price*item.quantity; total+=it; text+=`${i+1}. *${item.name}* (${item.size}ml) x ${item.quantity} = ₹${it}\n`; }); text+=`\n*Total: ₹${total}*\n\nPlease confirm my order.`; window.open(`https://wa.me/919912959912?text=${encodeURIComponent(text)}`,'_blank'); }
+        window.addEventListener('DOMContentLoaded',()=>{ renderProducts(productsData); });
+    </script>
+</body>
+</html>
